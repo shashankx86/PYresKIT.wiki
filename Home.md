@@ -2,7 +2,7 @@
 PYresKIT is a Python Module loaded with Python Tools/Resources.
 
 ## Features 
-- Playing a video on YouTube
+- Play on YouTube
 - Speak/Print Jokes
 - Stream Audio, Video and Screen
 - Run Windows Subsystem for Linux (aka WSL) Commands
