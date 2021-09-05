@@ -2,7 +2,7 @@
 
 Through `playonyt` function you can play video on YouTube
 
-## Example
+## Code
 ```python
 import pyreskit
 
